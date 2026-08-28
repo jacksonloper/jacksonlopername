@@ -4,8 +4,6 @@
 
 // ---------------------------------------------------------------- contact
 #let address = ("621 W Summit St", "Ann Arbor, Michigan 48103")
-#let phone = "434-981-3983"
-#let email = "hloper@gmail.com"
 
 // ---------------------------------------------------------------- styling
 #set document(title: "Jackson Loper -- CV", author: "Jackson Loper")
@@ -41,16 +39,10 @@
 }
 
 // ---------------------------------------------------------------- header
-#grid(
-  columns: (1fr, auto),
-  align: (left, right),
-  text(size: 9.5pt, address.join(linebreak())),
-  text(size: 9.5pt, [#phone #linebreak() #link("mailto:" + email)[#email]]),
-)
-
-#v(1.1em)
 #align(center, text(size: 20pt, weight: "medium", "Jackson Loper"))
-#v(0.8em)
+#v(0.35em)
+#align(center, text(size: 9.5pt, fill: luma(60), address.join(", ")))
+#v(1em)
 
 // ---------------------------------------------------------------- body
 #section("Education")
